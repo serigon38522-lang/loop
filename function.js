@@ -1,8 +1,6 @@
 function add(a, b) {
 
-
     console.log(a + b);
-
 
 }
 
@@ -16,7 +14,7 @@ function sub() {
 add(6, 0)
 sub()
 sub()
-sub()
+
 
 function mul() {
     console.log(2 * 3);
